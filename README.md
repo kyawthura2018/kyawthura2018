@@ -45,19 +45,11 @@ I build secure, scalable applications across full-stack development, blockchain,
 
 ## GitHub Activity
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kyawthura2018&theme=github" alt="GitHub contribution summary" />
-</p>
+Explore my latest repositories and contribution history directly on GitHub:
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kyawthura2018&theme=github" alt="Repositories per language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kyawthura2018&theme=github" alt="Most committed languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kyawthura2018&theme=github" alt="GitHub statistics" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kyawthura2018&theme=github&utcOffset=6.5" alt="Most productive time" />
-</p>
+- [![Repositories](https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kyawthura2018?tab=repositories)
+- [![Contributions](https://img.shields.io/badge/Contributions-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kyawthura2018?tab=overview)
+- [![Stars](https://img.shields.io/badge/Starred_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kyawthura2018?tab=stars)
 
 ## Connect
 
