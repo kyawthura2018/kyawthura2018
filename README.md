@@ -2,7 +2,7 @@
 
 **Software Engineer | Full-Stack Developer | Blockchain Enthusiast**
 
-I build secure, scalable applications across full-stack development, blockchain, and financial technology. My experience includes equity financing, equity transfer, and secure messaging solutions.
+Software Engineer specializing in full-stack development, blockchain engineering, AI-powered KYC, and FinTech systems. Experienced in building scalable backend services, REST APIs, smart contracts, digital wallets, equity platforms, secure messaging, and identity verification pipelines using OCR and biometric technologies. Focused on system architecture, cryptographic security, and high-performance applications.
 
 ## Focus Areas
 
